@@ -2,11 +2,10 @@
 publish: true
 title: ngüpàg
 created: 2026-10-25T16:33:19.336Z
-modified: 2026-11-10T14:30:48.043Z
+modified: 2026-11-12T03:14:07.907Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** ŋy.pɑg
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (adv.) for what? for what reason, cause, or purpose?.
 
 ---
 
@@ -34,8 +33,8 @@ tags:
 
 |Word5|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngü\|ngü]]|-|- (interrogative)|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngükï\|ngükï]]|- adverb|- how|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- adverb|- which|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/pàg\|pàg]]|- verb|- to cause|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/tehehhüfàpàg\|tehehhüfàpàg]]|- noun|- soulmate|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/pàg\|pàg]]|- verb|- to cause|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- pronoun|- which|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngükï\|ngükï]]|- adverb|- how|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngü\|ngü]]|-|- (interrogative)|

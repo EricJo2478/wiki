@@ -44,6 +44,6 @@ hhütàhhëzae "in a dark manner; darkly"
 
 |Word3|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï\|hhüwï]]|- noun|- mystery<br>- what<br>- who|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|

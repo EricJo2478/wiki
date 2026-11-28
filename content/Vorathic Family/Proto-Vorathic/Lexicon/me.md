@@ -2,11 +2,10 @@
 publish: true
 title: me
 created: 2026-10-25T04:26:49.554Z
-modified: 2026-11-10T14:28:05.786Z
+modified: 2026-11-12T02:54:12.509Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** me
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (v.) to go down or rest on the knees or a knee often in subserviance to something.
 
 ---
 

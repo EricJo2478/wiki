@@ -2,11 +2,10 @@
 publish: true
 title: ti
 created: 2026-10-25T14:19:14.759Z
-modified: 2026-11-10T14:44:59.342Z
+modified: 2026-11-14T14:58:27.447Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** ti
@@ -15,7 +14,8 @@ tags:
 
 ### Definitions
 
--
+- (n.I) the masticating and tasting apparatus.
+- (n.I) the oral opening or cavity considered as the source of vocal utterance.
 
 ---
 
@@ -24,6 +24,24 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+tiwëd "cavern"
+tivu "slit"
+tihoetegë "gnashing horde"
+tisoengà "silence"
+tigë "devouring demon"
+tinod "lie", "slander"
+tiloer "oath"
+tihè "muzzle"
+tiwà "a mute"
+tihü "appetite"
+titë "heading into a trap"
+tifà "performed emerging from a space"
+titi "at present"
+tëti "impending"
+fàti "gone"
 
 ## Usage & Examples
 

@@ -44,5 +44,5 @@ hetàhhëzae "in a bright manner; brightly."
 
 |Word2|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hete\|hete]]|- noun|- fairy|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|

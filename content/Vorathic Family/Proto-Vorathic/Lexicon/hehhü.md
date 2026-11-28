@@ -35,8 +35,8 @@ tags:
 
 |Word5|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/he\|he]]|- verb|- light<br>- bright|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hete\|hete]]|- noun|- fairy|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï\|hhüwï]]|- noun|- mystery<br>- what<br>- who|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hhü\|hhü]]|- verb|- darkness<br>- dark|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï\|hhüwï]]|- noun|- mystery<br>- what<br>- who|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hete\|hete]]|- noun|- fairy|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/he\|he]]|- verb|- light<br>- bright|

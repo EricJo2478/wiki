@@ -2,20 +2,19 @@
 publish: true
 title: zae
 created: 2026-10-25T14:21:43.019Z
-modified: 2026-11-10T14:50:51.534Z
+modified: 2026-11-28T16:01:12.730Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** zæ
-- **Part of Speech:** noun,postposition
+- **Part of Speech:** postposition
 - **Root:** zae
 
 ### Definitions
 
--
+- (post.) (a grammatical case that expresses accompaniment or companionship, roughly meaning "with," "together with," or "in company with")
 
 ---
 
@@ -24,6 +23,24 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+zaewëd "border (nation)"
+zaevu "border (non-nation)"
+zaehoetegë "allies"
+zaesoengà "something with no limit"
+zaegë "an infernal faction/group of allies"
+zaeloer "mutual aid"
+zaehè "wall", "siding", "brace"
+zaewà "traitor"
+zaehü "side", "flank"
+tizae "to the side", "aside"
+tëzae "from the flank", "from the side"
+fàzae "alongside", "while flanking"
+zaeti "concurrently"
+zaetë "next in line", "immediate future"
+zaefà "just past", "immediate past"
 
 ## Usage & Examples
 

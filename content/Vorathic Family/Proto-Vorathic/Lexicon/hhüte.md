@@ -33,12 +33,12 @@ tags:
 
 |Word9|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hete\|hete]]|- noun|- fairy|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hhü\|hhü]]|- verb|- darkness<br>- dark|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï\|hhüwï]]|- noun|- mystery<br>- what<br>- who|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/te\|te]]|- noun|- being|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/tegë\|tegë]]|- noun|- demon|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/tehè\|tehè]]|- noun|- human<br>- mortal|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/tehehhüfàpàg\|tehehhüfàpàg]]|- noun|- soulmate|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/tegë\|tegë]]|- noun|- demon|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/te\|te]]|- noun|- being|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï\|hhüwï]]|- noun|- mystery<br>- what<br>- who|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hhü\|hhü]]|- verb|- darkness<br>- dark|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hete\|hete]]|- noun|- fairy|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/zaete\|zaete]]|- postposition<br>- conjunction|- against<br>- but|

@@ -2,11 +2,10 @@
 publish: true
 title: ràb
 created: 2026-11-08T03:02:34.845Z
-modified: 2026-11-10T14:34:42.852Z
+modified: 2026-11-12T03:51:12.649Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** ɹɑb
@@ -15,7 +14,11 @@ tags:
 
 ### Definitions
 
--
+- (n.IV) an implement, especially one held in the hand, as a hammer, saw, or file, for performing or facilitating mechanical operations.
+- (n.IV) any instrument of manual operation.
+- (n.IV) the machine itself; a machine tool.
+- (n.IV) anything used as a means of accomplishing a task or purpose.
+- (n.IV) any article used in some activity, especially an instrument, tool, or utensil.
 
 ---
 
@@ -24,6 +27,18 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+ràbwëd "industry", "factory"
+ràbvu "gadget", "delicate tool"
+ràbhoetegë "toolbox", "arsenal"
+ràbsoengà "junk", "garbage", "trash"
+ràbgë "minion"
+ràbnod "artifact"
+ràbloer "torch"
+ràbwà "scrap", "broken tool"
+ràbhü "utility", "useful thing"
 
 ## Usage & Examples
 

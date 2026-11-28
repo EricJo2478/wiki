@@ -2,11 +2,10 @@
 publish: true
 title: voe
 created: 2026-10-25T14:48:54.075Z
-modified: 2026-11-10T14:46:18.792Z
+modified: 2026-11-14T15:09:53.899Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** vø
@@ -15,7 +14,8 @@ tags:
 
 ### Definitions
 
--
+- (v.) to plan secretly, especially something hostile or evil.
+- (v.) to plan or scheme secretly; form a plot; conspire.
 
 ---
 
@@ -24,6 +24,13 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+toetegë "a schemer"
+toengà "a lair"
+toeràb "a mind"
+toetë "to act on instinct"
 
 ## Usage & Examples
 

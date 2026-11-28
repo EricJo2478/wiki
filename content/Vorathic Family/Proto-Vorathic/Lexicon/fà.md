@@ -2,7 +2,7 @@
 publish: true
 title: fà
 created: 2026-10-13T14:29:09.473Z
-modified: 2026-11-10T14:23:54.897Z
+modified: 2026-11-12T15:40:30.970Z
 tags:
   - lexicon
   - word

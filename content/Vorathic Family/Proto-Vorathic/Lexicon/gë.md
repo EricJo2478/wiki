@@ -2,7 +2,7 @@
 publish: true
 title: gë
 created: 2026-10-26T02:02:13.282Z
-modified: 2026-11-10T14:24:06.871Z
+modified: 2026-11-12T02:46:47.753Z
 tags:
   - lexicon
   - word
@@ -14,7 +14,7 @@ tags:
 
 ### Definitions
 
-- (to mark a noun as being related to demons or general animate beings.)
+- (post.) (to mark a noun as being related to demons or general animate beings.)
 
 ---
 

@@ -2,11 +2,10 @@
 publish: true
 title: nod
 created: 2026-10-26T02:00:36.976Z
-modified: 2026-11-10T14:32:51.002Z
+modified: 2026-11-12T03:26:50.799Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** nod
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (post.) (to mark a noun as related to darkness or dark beings.)
 
 ---
 

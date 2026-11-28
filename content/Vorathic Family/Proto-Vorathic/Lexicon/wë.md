@@ -2,11 +2,10 @@
 publish: true
 title: wë
 created: 2026-10-25T14:36:23.965Z
-modified: 2026-11-10T14:49:16.036Z
+modified: 2026-11-14T15:16:21.975Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** wə
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (pro.) the pronoun of the second person singular or plural, used of the person or persons being addressed.
 
 ---
 

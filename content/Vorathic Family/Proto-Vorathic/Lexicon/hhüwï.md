@@ -38,8 +38,8 @@ tags:
 
 |Word5|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/wï\|wï]]|- noun<br>- pronoun|- thing<br>- they<br>- them<br>- it|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- pronoun|- which|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hhü\|hhü]]|- verb|- darkness<br>- dark|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- adverb|- which|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/wï\|wï]]|- noun<br>- pronoun|- thing<br>- they<br>- them<br>- it|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|

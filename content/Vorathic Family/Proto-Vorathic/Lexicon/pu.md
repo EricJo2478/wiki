@@ -2,11 +2,10 @@
 publish: true
 title: pu
 created: 2026-10-25T14:54:01.196Z
-modified: 2026-11-10T14:34:09.821Z
+modified: 2026-11-12T03:37:49.226Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** pu
@@ -15,7 +14,8 @@ tags:
 
 ### Definitions
 
--
+- (conj.) (used to connect words, phrases, or clauses representing alternatives).
+- (conj.) (used to connect alternative terms for the same thing).
 
 ---
 

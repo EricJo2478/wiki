@@ -2,11 +2,10 @@
 publish: true
 title: su
 created: 2026-10-25T14:28:57.367Z
-modified: 2026-11-10T14:36:50.256Z
+modified: 2026-11-12T14:53:33.763Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** su
@@ -15,7 +14,9 @@ tags:
 
 ### Definitions
 
--
+- (v.) to press upon or against (a person or thing).
+- (v.) to move (something or someone) in a specified way by exerting force; shove; drive.
+- (v.) to make (one's way) by thrusting obstacles aside.
 
 ---
 
@@ -24,6 +25,17 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+sutegë "brawler"
+sungà "brawling pit", "boxing ring"
+suràb "battering ram"
+sutë "to pull"
+sunod "malicious push"
+suloer "collective push", "helpful push"
+suwà "failed push"
+suhü "movement", "kinetic energy"
 
 ## Usage & Examples
 

@@ -2,11 +2,10 @@
 publish: true
 title: sae
 created: 2026-10-25T14:21:04.063Z
-modified: 2026-11-10T14:35:10.538Z
+modified: 2026-11-12T14:29:33.342Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** sæ
@@ -15,7 +14,8 @@ tags:
 
 ### Definitions
 
--
+- (n.I) the terminal part of the forelimb
+- (post.) (representing possesion of another noun)
 
 ---
 
@@ -24,6 +24,21 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+saevu "finger", "claw (indv.)", "pencil", "stylus"
+saesoengà "upper arm (above the wrist)"
+saenod "assassin"
+saeloer "healing touch", "healing hand"
+saehè "shackles", "handcuffs"
+saewà "broken hand", "broken bone"
+tisae "securely", "at hand", "with control"
+tësae "while incoming", "within reach"
+fàsae "while fleeing"
+saeti "currently"
+saetë "in the days ahead"
+saefà "in the past", "that had slipt through your fingers"
 
 ## Usage & Examples
 

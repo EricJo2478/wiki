@@ -2,11 +2,10 @@
 publish: true
 title: vu
 created: 2026-10-25T14:28:09.590Z
-modified: 2026-11-10T14:46:36.228Z
+modified: 2026-11-14T15:14:00.686Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** vu
@@ -15,7 +14,9 @@ tags:
 
 ### Definitions
 
--
+- (n.III) a person between birth and puberty or full growth.
+- (n.III) a son or daughter; offspring considered with regard to parents.
+- (n.III) a descendant.
 
 ---
 
@@ -24,6 +25,17 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+vuwëd "adolecent", "teenager"
+vuvu "a baby", "an infant"
+vuhoetegë "a generation"
+vusoengà "a childless creature"
+vuloer "a protected ward"
+vuhè "a hostage"
+vuwà "a broken lineage"
+vuhü "childhood", "innocence"
 
 ## Usage & Examples
 

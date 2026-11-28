@@ -33,11 +33,11 @@ tags:
 
 |Word8|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/he\|he]]|- verb|- light<br>- bright|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/te\|te]]|- noun|- being|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/tegë\|tegë]]|- noun|- demon|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/tehè\|tehè]]|- noun|- human<br>- mortal|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/tehehhüfàpàg\|tehehhüfàpàg]]|- noun|- soulmate|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/tegë\|tegë]]|- noun|- demon|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/te\|te]]|- noun|- being|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hehhü\|hehhü]]|- verb|- balance|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/he\|he]]|- verb|- light<br>- bright|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/zaete\|zaete]]|- postposition<br>- conjunction|- against<br>- but|

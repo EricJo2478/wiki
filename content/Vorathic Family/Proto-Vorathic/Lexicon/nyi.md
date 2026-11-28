@@ -2,11 +2,10 @@
 publish: true
 title: nyi
 created: 2026-10-25T14:30:18.784Z
-modified: 2026-11-10T14:33:17.738Z
+modified: 2026-11-12T03:31:38.172Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** ɲi
@@ -15,7 +14,9 @@ tags:
 
 ### Definitions
 
--
+- (v.) to utter a loud, sharp, piercing cry.
+- (v.) to emit a shrill, piercing sound.
+- (v.) to shout or speak shrilly, especially with harsh or exaggerated words.
 
 ---
 
@@ -24,6 +25,13 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+nyitegë "banshee"
+nyingà "torture chamber"
+nyiràb "megaphone"
+nyitë "to silence", "to interupt"
 
 ## Usage & Examples
 

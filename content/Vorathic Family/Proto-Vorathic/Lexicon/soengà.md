@@ -2,11 +2,10 @@
 publish: true
 title: soengà
 created: 2026-10-28T03:46:52.305Z
-modified: 2026-11-10T14:36:26.019Z
+modified: 2026-11-12T14:46:44.782Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** sø.ŋɑ
@@ -15,7 +14,11 @@ tags:
 
 ### Definitions
 
--
+- (n.II) no thing; not anything
+- (n.II) something that is nonexistent.
+- (n.II) something of no importance or significance.
+- (n.II) something that is without quantity or magnitude.
+- (n.II) the fact or state of containing nothing or of being without the usual or appropriate contents.
 
 ---
 
@@ -34,5 +37,5 @@ tags:
 
 |Word2|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngà\|ngà]]|- noun|- place|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/soe\|soe]]|- verb<br>- auxiliary|- to fail<br>- (negative)|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngà\|ngà]]|- noun|- place|

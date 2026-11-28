@@ -2,11 +2,10 @@
 publish: true
 title: pàg
 created: 2026-10-25T14:46:29.082Z
-modified: 2026-11-10T14:33:42.560Z
+modified: 2026-11-12T03:35:31.163Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** pɑg
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (v.) to be the cause of; bring about.
 
 ---
 
@@ -24,6 +23,13 @@ tags:
 - **Derivational Process:** root
 - **Proto-Form:**
 - **Historical Shift Notes:**
+
+## Derivation
+
+pàgtegë "provoker", "instigator"
+pàgngà "ground zero", "nexus", "epicentre"
+pàgràb "whip"
+pàgtë "to stand by", "to watch", "to witness"
 
 ## Usage & Examples
 
@@ -34,5 +40,5 @@ tags:
 
 |Word2|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüpàg\|ngüpàg]]|- adverb|- why|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/tehehhüfàpàg\|tehehhüfàpàg]]|- noun|- soulmate|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüpàg\|ngüpàg]]|- adverb|- why|

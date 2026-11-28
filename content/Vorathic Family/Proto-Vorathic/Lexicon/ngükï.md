@@ -2,22 +2,21 @@
 publish: true
 title: ngükï
 created: 2026-10-25T16:29:05.015Z
-modified: 2026-11-10T14:30:12.972Z
+modified: 2026-11-12T03:13:24.166Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
-- **Orthography:** <span class="proto-vorathic"></span>
-
-* **Pronunciation (IPA):** ŋy.kɨ
-* **Part of Speech:** adverb
-* **Root:** [[Vorathic Family/Proto-Vorathic/Lexicon/kï.md|kï]],[[Vorathic Family/Proto-Vorathic/Lexicon/ngü.md|ngü]]
+- **Pronunciation (IPA):** ŋy.kɨ
+- **Part of Speech:** adverb
+- **Root:** [[Vorathic Family/Proto-Vorathic/Lexicon/kï.md|kï]],[[Vorathic Family/Proto-Vorathic/Lexicon/ngü.md|ngü]]
 
 ### Definitions
 
--
+- (adv.) in what way or manner; by what means?.
+- (adv.) to what effect; with what meaning?.
+- (adv.) in what form or shape?.
 
 ---
 
@@ -36,7 +35,7 @@ tags:
 
 |Word4|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/kï\|kï]]|- noun|- manner<br>- way<br>- method|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngü\|ngü]]|-|- (interrogative)|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- pronoun|- which|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/ngüpàg\|ngüpàg]]|- adverb|- why|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- adverb|- which|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngü\|ngü]]|-|- (interrogative)|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/kï\|kï]]|- noun|- manner<br>- way<br>- method|

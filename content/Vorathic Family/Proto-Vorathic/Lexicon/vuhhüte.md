@@ -2,11 +2,10 @@
 publish: true
 title: vuhhüte
 created: 2026-10-25T16:36:24.069Z
-modified: 2026-11-10T14:48:00.413Z
+modified: 2026-11-14T15:14:50.820Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** vu.ɦy.te
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (n.II) an undead creature with a reanimated human body, typically depicted in science fiction or horror stories as contagious to the living by bite and vulnerable only to serious head trauma.
 
 ---
 
@@ -34,5 +33,5 @@ tags:
 
 |Word2|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/vu\|vu]]|- noun|- child|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/hhüte\|hhüte]]|- noun|- undead|

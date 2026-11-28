@@ -2,11 +2,10 @@
 publish: true
 title: tësu
 created: 2026-10-28T03:38:33.905Z
-modified: 2026-11-10T14:44:28.723Z
+modified: 2026-11-14T14:43:40.885Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** tə.su
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (v.) to decline acceptance, consent, or compliance.
 
 ---
 
@@ -34,5 +33,5 @@ tags:
 
 |Word2|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/su\|su]]|- verb|- to push|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/të\|të]]|- noun<br>- postposition|- back<br>- (ablative case)|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/su\|su]]|- verb|- to push|

@@ -2,11 +2,10 @@
 publish: true
 title: wà
 created: 2026-10-25T14:22:14.974Z
-modified: 2026-11-10T14:48:48.071Z
+modified: 2026-11-14T15:15:36.297Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** wɑ
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- (post.) (to mark a noun as being broken.)
 
 ---
 

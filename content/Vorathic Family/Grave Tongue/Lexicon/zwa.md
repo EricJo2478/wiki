@@ -13,7 +13,7 @@ tags:
 
 * **Pronunciation (IPA):** zwa
 * **Part of Speech:** conjunction
-* **Root:** [[Vorathic Family/Infernal/Lexicon/za.md|za]]
+* **Root:** [[Vorathic Family/Vorathic/Lexicon/za.md|za]]
 
 ### Definitions
 

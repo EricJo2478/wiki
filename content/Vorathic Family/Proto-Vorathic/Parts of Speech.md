@@ -11,45 +11,46 @@ In this area we will break down the different parts of speech in [[Vorathic Fami
 
 # Nouns
 
-| Word                                                                     | Meaning                                                      |
-| ------------------------------------------------------------------------ | ------------------------------------------------------------ |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/fà.md\|fà]]                     | <ul><li>belly</li><li>(illative case)</li></ul>              |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hete.md\|hete]]                 | <ul><li>fairy</li></ul>                                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hhë.md\|hhë]]                   | <ul><li>essence</li></ul>                                    |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hhüte.md\|hhüte]]               | <ul><li>undead</li></ul>                                     |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï.md\|hhüwï]]               | <ul><li>mystery</li><li>what</li><li>who</li></ul>           |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hoe.md\|hoe]]                   | <ul><li>many</li><li>lots</li></ul>                          |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/kï.md\|kï]]                     | <ul><li>manner</li><li>way</li><li>method</li></ul>          |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/lo.md\|lo]]                     | <ul><li>we</li><li>i</li></ul>                               |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/loer.md\|loer]]                 | <ul><li>(class III)</li></ul>                                |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/ngà.md\|ngà]]                   | <ul><li>place</li></ul>                                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/ràb.md\|ràb]]                   | <ul><li>tool</li><li>instrument</li></ul>                    |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/sae.md\|sae]]                   | <ul><li>hand</li><li>(genitive case)</li></ul>               |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/soengà.md\|soengà]]             | <ul><li>empty</li><li>nothing</li></ul>                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/tàghhë.md\|tàghhë]]             | <ul><li>power</li><li>strength</li></ul>                     |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/te.md\|te]]                     | <ul><li>being</li></ul>                                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/të.md\|të]]                     | <ul><li>back</li><li>(ablative case)</li></ul>               |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/tegë.md\|tegë]]                 | <ul><li>demon</li></ul>                                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/tehè.md\|tehè]]                 | <ul><li>human</li><li>mortal</li></ul>                       |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/tehehhüfàpàg.md\|tehehhüfàpàg]] | <ul><li>soulmate</li></ul>                                   |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/ti.md\|ti]]                     | <ul><li>mouth</li><li>(allative case)</li></ul>              |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/vëhh.md\|vëhh]]                 | <ul><li>apple</li></ul>                                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/vu.md\|vu]]                     | <ul><li>child</li></ul>                                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/vuhhüte.md\|vuhhüte]]           | <ul><li>zombie</li></ul>                                     |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/wà.md\|wà]]                     | <ul><li>(class V)</li></ul>                                  |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/wë.md\|wë]]                     | <ul><li>you</li></ul>                                        |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/wëd.md\|wëd]]                   | <ul><li>mountain</li></ul>                                   |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/wï.md\|wï]]                     | <ul><li>thing</li><li>they</li><li>them</li><li>it</li></ul> |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/zae.md\|zae]]                   | <ul><li>side</li><li>(comitative case)</li></ul>             |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/zun.md\|zun]]                   | <ul><li>face</li></ul>                                       |
+| Word                                                                     | Meaning                                                                 |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/fà.md\|fà]]                     | <ul><li>belly</li><li>(illative case)</li></ul>                         |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hete.md\|hete]]                 | <ul><li>fairy</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hhë.md\|hhë]]                   | <ul><li>essence</li></ul>                                               |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hhüte.md\|hhüte]]               | <ul><li>undead</li></ul>                                                |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï.md\|hhüwï]]               | <ul><li>mystery</li><li>what</li><li>who</li></ul>                      |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hoe.md\|hoe]]                   | <ul><li>many</li><li>lots</li></ul>                                     |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/kï.md\|kï]]                     | <ul><li>manner</li><li>way</li><li>method</li></ul>                     |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/lo.md\|lo]]                     | <ul><li>we</li><li>i</li></ul>                                          |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/loer.md\|loer]]                 | <ul><li>(class III)</li></ul>                                           |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/ngà.md\|ngà]]                   | <ul><li>place</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï.md\|ngüwï]]               | <ul><li>which</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/ràb.md\|ràb]]                   | <ul><li>tool</li><li>instrument</li></ul>                               |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/sae.md\|sae]]                   | <ul><li>hand</li><li>(genitive case)</li><li>hoof</li><li>paw</li></ul> |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/soengà.md\|soengà]]             | <ul><li>nothing</li><li>emptyness</li></ul>                             |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/tàghhë.md\|tàghhë]]             | <ul><li>power</li><li>strength</li></ul>                                |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/te.md\|te]]                     | <ul><li>being</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/të.md\|të]]                     | <ul><li>back</li><li>(ablative case)</li></ul>                          |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/tegë.md\|tegë]]                 | <ul><li>demon</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/tehè.md\|tehè]]                 | <ul><li>human</li><li>mortal</li></ul>                                  |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/tehehhüfàpàg.md\|tehehhüfàpàg]] | <ul><li>soulmate</li></ul>                                              |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/ti.md\|ti]]                     | <ul><li>mouth</li><li>(allative case)</li></ul>                         |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/vëhh.md\|vëhh]]                 | <ul><li>apple</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/vu.md\|vu]]                     | <ul><li>child</li></ul>                                                 |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/vuhhüte.md\|vuhhüte]]           | <ul><li>zombie</li></ul>                                                |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/wà.md\|wà]]                     | <ul><li>(class V)</li></ul>                                             |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/wë.md\|wë]]                     | <ul><li>you</li></ul>                                                   |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/wëd.md\|wëd]]                   | <ul><li>mountain</li></ul>                                              |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/wï.md\|wï]]                     | <ul><li>thing</li><li>they</li><li>them</li><li>it</li></ul>            |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/zun.md\|zun]]                   | <ul><li>face</li></ul>                                                  |
 
 # Pronouns
 
-| Word                                                 | Meaning                                                      |
-| ---------------------------------------------------- | ------------------------------------------------------------ |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/lo.md\|lo]] | <ul><li>we</li><li>i</li></ul>                               |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/wë.md\|wë]] | <ul><li>you</li></ul>                                        |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/wï.md\|wï]] | <ul><li>thing</li><li>they</li><li>them</li><li>it</li></ul> |
+| Word                                                       | Meaning                                                      |
+| ---------------------------------------------------------- | ------------------------------------------------------------ |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/lo.md\|lo]]       | <ul><li>we</li><li>i</li></ul>                               |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï.md\|ngüwï]] | <ul><li>which</li></ul>                                      |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/wë.md\|wë]]       | <ul><li>you</li></ul>                                        |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/wï.md\|wï]]       | <ul><li>thing</li><li>they</li><li>them</li><li>it</li></ul> |
 
 # Verbs
 
@@ -68,7 +69,6 @@ In this area we will break down the different parts of speech in [[Vorathic Fami
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ngoe.md\|ngoe]]     | <ul><li>here</li><li>this</li></ul>                      |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ngükï.md\|ngükï]]   | <ul><li>how</li></ul>                                    |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ngüpàg.md\|ngüpàg]] | <ul><li>why</li></ul>                                    |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï.md\|ngüwï]]   | <ul><li>which</li></ul>                                  |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ni.md\|ni]]         | <ul><li>to remember</li><li>(past tense)</li></ul>       |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/nyi.md\|nyi]]       | <ul><li>to scream</li></ul>                              |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/pàg.md\|pàg]]       | <ul><li>to cause</li></ul>                               |
@@ -109,23 +109,22 @@ In this area we will break down the different parts of speech in [[Vorathic Fami
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ngoe.md\|ngoe]]     | <ul><li>here</li><li>this</li></ul>  |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ngükï.md\|ngükï]]   | <ul><li>how</li></ul>                |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/ngüpàg.md\|ngüpàg]] | <ul><li>why</li></ul>                |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï.md\|ngüwï]]   | <ul><li>which</li></ul>              |
 | [[Vorathic Family/Proto-Vorathic/Lexicon/zoezae.md\|zoezae]] | <ul><li>also</li><li>and</li></ul>   |
 
 # Postpositions
 
-| Word                                                       | Meaning                                          |
-| ---------------------------------------------------------- | ------------------------------------------------ |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/fà.md\|fà]]       | <ul><li>belly</li><li>(illative case)</li></ul>  |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/gë.md\|gë]]       | <ul><li>(class I)</li></ul>                      |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hè.md\|hè]]       | <ul><li>(class IV)</li></ul>                     |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/hü.md\|hü]]       | <ul><li>(class VI)</li></ul>                     |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/nod.md\|nod]]     | <ul><li>(class III)</li></ul>                    |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/sae.md\|sae]]     | <ul><li>hand</li><li>(genitive case)</li></ul>   |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/të.md\|të]]       | <ul><li>back</li><li>(ablative case)</li></ul>   |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/ti.md\|ti]]       | <ul><li>mouth</li><li>(allative case)</li></ul>  |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/zae.md\|zae]]     | <ul><li>side</li><li>(comitative case)</li></ul> |
-| [[Vorathic Family/Proto-Vorathic/Lexicon/zaete.md\|zaete]] | <ul><li>against</li><li>but</li></ul>            |
+| Word                                                       | Meaning                                                                 |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------- |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/fà.md\|fà]]       | <ul><li>belly</li><li>(illative case)</li></ul>                         |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/gë.md\|gë]]       | <ul><li>(class I)</li></ul>                                             |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hè.md\|hè]]       | <ul><li>(class IV)</li></ul>                                            |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/hü.md\|hü]]       | <ul><li>(class VI)</li></ul>                                            |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/nod.md\|nod]]     | <ul><li>(class II)</li></ul>                                            |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/sae.md\|sae]]     | <ul><li>hand</li><li>(genitive case)</li><li>hoof</li><li>paw</li></ul> |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/të.md\|të]]       | <ul><li>back</li><li>(ablative case)</li></ul>                          |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/ti.md\|ti]]       | <ul><li>mouth</li><li>(allative case)</li></ul>                         |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/zae.md\|zae]]     | <ul><li>(comitative case)</li></ul>                                     |
+| [[Vorathic Family/Proto-Vorathic/Lexicon/zaete.md\|zaete]] | <ul><li>against</li><li>but</li></ul>                                   |
 
 # Conjunctions
 

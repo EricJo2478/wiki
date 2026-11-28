@@ -2,11 +2,10 @@
 publish: true
 title: ngü
 created: 2026-10-25T14:44:42.303Z
-modified: 2026-11-10T14:29:34.591Z
+modified: 2026-11-12T03:11:38.753Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** ŋy
@@ -15,7 +14,7 @@ tags:
 
 ### Definitions
 
--
+- A mark indicating a question
 
 ---
 
@@ -34,6 +33,6 @@ tags:
 
 |Word3|POS|Meaning|
 |---|---|---|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngükï\|ngükï]]|- adverb|- how|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- pronoun|- which|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/ngüpàg\|ngüpàg]]|- adverb|- why|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- adverb|- which|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngükï\|ngükï]]|- adverb|- how|

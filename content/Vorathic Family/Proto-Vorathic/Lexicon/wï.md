@@ -2,11 +2,10 @@
 publish: true
 title: wï
 created: 2026-10-25T14:43:56.336Z
-modified: 2026-11-10T14:49:56.063Z
+modified: 2026-11-14T15:22:41.201Z
 tags:
   - lexicon
   - word
-  - WIP
 ---
 
 - **Pronunciation (IPA):** wɨ
@@ -15,7 +14,10 @@ tags:
 
 ### Definitions
 
--
+- (pro.) (used to represent an inanimate thing understood, previously mentioned, about to be mentioned, or present in the immediate context).
+- (pro.) (used to represent an animal understood, previously mentioned, or about to be mentioned whose sex is unknown or disregarded).
+- (pro.) (used to represent a person of previously unknown identity, in a sentence seeking, establishing, or commenting on their identity).
+- (n.VI) a material object without life or consciousness; an inanimate object.
 
 ---
 
@@ -34,5 +36,5 @@ tags:
 
 |Word2|POS|Meaning|
 |---|---|---|
+|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- pronoun|- which|
 |[[Vorathic Family/Proto-Vorathic/Lexicon/hhüwï\|hhüwï]]|- noun|- mystery<br>- what<br>- who|
-|[[Vorathic Family/Proto-Vorathic/Lexicon/ngüwï\|ngüwï]]|- adverb|- which|
